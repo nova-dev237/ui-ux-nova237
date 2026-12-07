@@ -162,3 +162,53 @@ At completion, report briefly:
 
 ## Design judgment
 Do not blindly apply every principle to every screen. Choose only what supports the task. A clean static interface is better than a busy interface full of animation. Prioritize clarity, accessibility, speed, trust, and task completion over visual tricks.
+
+
+## 8. Visual design rules from the additional Nova references
+
+### A. Limit and organize the color palette
+- Start with a restrained palette: one primary brand color, supporting neutrals, and semantic colors for success, warning, and error.
+- Keep the main design to about three principal colors. This is a practical constraint, not a ban on tints, shades, or accessible status colors.
+- Define color tokens and reuse them consistently across buttons, links, backgrounds, borders, and states.
+- Check contrast. Never use color as the only way to communicate meaning.
+
+### B. Keep the visual style coherent
+- Use a consistent typographic system, component language, icon style, border treatment, radii, shadows, and interaction behavior.
+- Avoid mixing unrelated visual styles, random icon families, inconsistent button shapes, or different card treatments without a clear reason.
+- Reuse components and design tokens so the same type of element looks and behaves the same throughout the product.
+- Vary styles only when the variation communicates hierarchy or a distinct purpose.
+
+### C. Give content enough space
+- Use generous, intentional whitespace around sections, headings, cards, and controls.
+- Avoid cramped margins, inconsistent gaps, and interfaces where every element competes for attention.
+- Establish a spacing scale and apply it consistently; align elements to a clear grid.
+- Use whitespace to separate unrelated content and group related content.
+- Balance whitespace with content density; do not create empty space that hides information or forces unnecessary scrolling.
+
+### D. Build a readable typographic hierarchy
+- Define a small set of text roles: hero/display, page heading, section heading, body, supporting text, and labels.
+- Use consistent font sizes, weights, line heights, and text measure. Avoid arbitrary one-off values.
+- Keep body text comfortable to read and headings distinct without overwhelming the page.
+- Use fluid or responsive type sizing where it helps layouts adapt.
+- Avoid long lines, cramped line-height, and low-contrast secondary text.
+
+### E. Responsive typography and layout
+- Typography, spacing, and components must adapt to available width rather than simply shrink.
+- Check text wrapping, button labels, navigation, card stacking, and image crops at mobile and desktop widths.
+- Prevent overflow, clipped text, awkward wrapping, and controls that become too small on touch screens.
+
+## 9. Familiarity and Jakob's law
+- Follow familiar interaction conventions unless there is a strong product reason to innovate.
+- Users bring expectations from other websites and apps. Use recognizable navigation, search placement, form patterns, button behavior, and common gestures.
+- Keep established patterns consistent across the product so users do not need to relearn the interface on every screen.
+- Make novel interactions discoverable with clear affordances, labels, and guidance.
+- Do not copy another product's branding or exact visual identity; reuse familiar usability patterns, not protected expression.
+
+## 10. Additional visual review checklist
+- [ ] Main palette is restrained and color roles are consistent.
+- [ ] Typography follows a deliberate hierarchy and remains readable at all breakpoints.
+- [ ] Components share a coherent visual language.
+- [ ] Spacing follows a consistent scale and alignment system.
+- [ ] Whitespace separates and groups content intentionally.
+- [ ] Familiar interaction conventions are used where users expect them.
+- [ ] Any novel interaction is clearly signposted and easy to learn.

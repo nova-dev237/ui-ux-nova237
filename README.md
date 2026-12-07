@@ -18,3 +18,11 @@ Ask your coding agent to apply `Ui-UX-nova` when creating, reviewing, or improvi
 Success confirmation; element emphasis/scale; fade and blur; elastic motion; mask reveal; staged UI; background blur; frequency of use; Fitts' law; Hick's law; Doherty threshold; comments and user feedback.
 
 The skill turns these into implementation guidance with accessibility, responsive design, performance, and quality checks.
+
+
+## Added from the latest videos
+- Restrained palette (about three principal colors)
+- Coherent typography, components, and visual language
+- Generous whitespace and consistent spacing/grid
+- Responsive typography and layout
+- Jakob's law: familiar interaction conventions
