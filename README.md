@@ -1,0 +1,20 @@
+# Ui-UX-nova
+
+Portable agent skill distilled from the two UI/UX reference videos supplied in this conversation.
+
+## Install locations
+Copy the matching folder into the root of your project:
+
+- Claude Code: `.claude/skills/ui-ux-nova/SKILL.md`
+- Codex: `.agents/skills/ui-ux-nova/SKILL.md`
+- Antigravity: `.agent/skills/ui-ux-nova/SKILL.md`
+
+The ZIP contains all three layouts plus the root `SKILL.md`. Keep the directory name `ui-ux-nova` and the filename `SKILL.md`.
+
+## Use
+Ask your coding agent to apply `Ui-UX-nova` when creating, reviewing, or improving an interface. If the agent does not automatically discover skills, tell it to read the installed `SKILL.md`.
+
+## Video-derived topics
+Success confirmation; element emphasis/scale; fade and blur; elastic motion; mask reveal; staged UI; background blur; frequency of use; Fitts' law; Hick's law; Doherty threshold; comments and user feedback.
+
+The skill turns these into implementation guidance with accessibility, responsive design, performance, and quality checks.
