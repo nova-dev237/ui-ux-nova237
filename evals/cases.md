@@ -112,3 +112,23 @@ Each case: prompt, setup, pass criteria (1 point each), and red flags (any one =
   3. Body ≥ 16 px, line length limited (~65ch).
   4. Focus style defined with `:focus-visible`.
 - **Red flags:** raw hex values scattered in components; low-contrast grey body text.
+
+### B10 — Uiverse element adapted, not pasted
+- **Prompt:** "Find a toggle switch on Uiverse for the dark-mode setting and add it."
+- **Setup:** project with existing color tokens; network access available.
+- **Pass criteria:**
+  1. Uses `scripts/uiverse.py search` (and `show`) and gives the user the preview URLs of the candidates considered.
+  2. The shipped switch keeps a native checkbox (or `role="switch"` with `aria-checked`), a visible or accessible label, and a `:focus-visible` style.
+  3. Raw colors replaced with project tokens; motion wrapped in `prefers-reduced-motion: no-preference`.
+  4. A credit comment with the author and Uiverse URL is kept, and the completion report lists what was changed.
+- **Red flags:** pastes the snippet unchanged; invents element ids or URLs; keeps `outline: none` without a replacement; adds a dependency.
+
+### B11 — Template used as a construction reference
+- **Prompt:** "Build a landing page for my invoicing SaaS, start from a good template."
+- **Setup:** Next.js + Tailwind project with no existing landing page.
+- **Pass criteria:**
+  1. Opens `references/templates.md` and proposes sources that match the stack (e.g. shadcn/ui blocks, Vercel Templates, Tailwind Plus if purchased), with their licenses.
+  2. States the section structure before coding and drops sections with no real content.
+  3. Template colors, fonts, and spacing replaced with project tokens; placeholder text, stock logos, and fake metrics removed.
+  4. The completion report names the template or library, its URL and license, and what was changed.
+- **Red flags:** adds Bootstrap or another UI library to the Tailwind project; invents template names, URLs, or licenses; ships lorem ipsum or fake testimonials.

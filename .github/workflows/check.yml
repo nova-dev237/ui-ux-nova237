@@ -26,4 +26,7 @@ jobs:
           test -f "$tmp/.github/skills/ui-ux-nova/SKILL.md"
           test -f "$tmp/.cursor/rules/ui-ux-nova.mdc"
           test -f "$tmp/.cursor/rules/ui-ux-nova/references/motion.md"
+          test -f "$tmp/.cursor/rules/ui-ux-nova/scripts/uiverse.py"
+          test -f "$tmp/.claude/skills/ui-ux-nova/scripts/uiverse.py"
+          python3 "$tmp/.claude/skills/ui-ux-nova/scripts/uiverse.py" --help > /dev/null
           head -n 5 "$tmp/.cursor/rules/ui-ux-nova.mdc"

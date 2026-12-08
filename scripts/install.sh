@@ -39,12 +39,13 @@ for name in "${AGENTS[@]}"; do
       rules="$TARGET/.cursor/rules"
       rm -rf "$rules/ui-ux-nova"
       mkdir -p "$rules/ui-ux-nova"
-      cp -R "$SOURCE/references" "$rules/ui-ux-nova/"
+      cp -R "$SOURCE/references" "$SOURCE/scripts" "$rules/ui-ux-nova/"
       description="$(awk '/^---/{n++; next} n==1 && /^description:/{sub(/^description:[ ]*/, ""); print; exit}' "$SKILL_FILE")"
       {
         printf -- '---\ndescription: %s\nglobs:\nalwaysApply: false\n---\n' "$description"
         awk '/^---/{n++; if (n<=2) next} n>=2' "$SKILL_FILE" \
-          | sed 's#`references/#`.cursor/rules/ui-ux-nova/references/#g'
+          | sed -e 's#`references/#`.cursor/rules/ui-ux-nova/references/#g' \
+                -e 's#`scripts/#`.cursor/rules/ui-ux-nova/scripts/#g'
       } > "$rules/ui-ux-nova.mdc"
       echo "Installed for cursor: $rules/ui-ux-nova.mdc"
       continue

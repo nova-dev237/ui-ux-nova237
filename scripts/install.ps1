@@ -46,12 +46,13 @@ foreach ($Name in $Agent) {
         if (Test-Path $RefDir) { Remove-Item -Path $RefDir -Recurse -Force }
         New-Item -ItemType Directory -Path $RefDir -Force | Out-Null
         Copy-Item -Path (Join-Path $Source "references") -Destination $RefDir -Recurse -Force
+        Copy-Item -Path (Join-Path $Source "scripts") -Destination $RefDir -Recurse -Force
 
         $Content = Get-Content -Path $SkillFile -Raw
         $Match = [regex]::Match($Content, '(?s)^---\r?\n(.*?)\r?\n---\r?\n(.*)$')
         if (-not $Match.Success) { Write-Error "SKILL.md has no valid frontmatter." }
         $Description = ([regex]::Match($Match.Groups[1].Value, '(?m)^description:\s*(.+)$')).Groups[1].Value.Trim()
-        $Body = $Match.Groups[2].Value -replace '`references/', '`.cursor/rules/ui-ux-nova/references/'
+        $Body = $Match.Groups[2].Value -replace '`references/', '`.cursor/rules/ui-ux-nova/references/' -replace '`scripts/', '`.cursor/rules/ui-ux-nova/scripts/'
 
         $Mdc = "---`ndescription: $Description`nglobs:`nalwaysApply: false`n---`n$Body"
         $MdcPath = Join-Path $RulesDir "ui-ux-nova.mdc"

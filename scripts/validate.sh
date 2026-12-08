@@ -38,6 +38,11 @@ while IFS= read -r ref; do
   [[ -f "$SKILL_DIR/$ref" ]] || fail "SKILL.md references missing file: $ref"
 done < <(grep -oh 'references/[A-Za-z0-9_-]*\.md' "$SKILL_FILE" | sort -u)
 
+# Every scripts/<file> mentioned in the skill or its references must exist.
+while IFS= read -r ref; do
+  [[ -f "$SKILL_DIR/$ref" ]] || fail "skill mentions missing script: $ref"
+done < <(grep -oh 'scripts/[A-Za-z0-9_-]*\.py' "$SKILL_FILE" "$SKILL_DIR"/references/*.md | sort -u)
+
 while IFS= read -r ref; do
   [[ -f "$SKILL_DIR/references/$ref" ]] || fail "a reference file mentions missing file: $ref"
 done < <(grep -oh '`[a-z-]*\.md`' "$SKILL_DIR"/references/*.md | tr -d '`' | grep -v '^SKILL\.md$' | sort -u)

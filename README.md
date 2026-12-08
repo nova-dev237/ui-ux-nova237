@@ -14,7 +14,11 @@ ui-ux-nova/                  ← canonical source (edit only this)
     ├── motion.md            ← animation patterns, timing, safe reduced-motion code
     ├── checklist.md         ← single consolidated review checklist
     ├── research-workflow.md ← research-backed design process + comparison template
-    └── topics.md            ← dark mode, UX writing, loading/empty states, performance, i18n/RTL, navigation, Figma-to-code, UI code architecture, ethical design
+    ├── topics.md            ← dark mode, UX writing, loading/empty states, performance, i18n/RTL, navigation, Figma-to-code, UI code architecture, ethical design
+    ├── uiverse.md           ← finding and adapting Uiverse.io components
+    └── templates.md         ← template/component sources by stack + section structures per page type
+└── scripts/
+    └── uiverse.py           ← search the Uiverse.io open-source archive (Python 3, no dependencies)
 .claude/skills/ui-ux-nova/   ← ready-to-copy copy for Claude Code
 .agents/skills/ui-ux-nova/   ← ready-to-copy copy for Codex and Antigravity
 scripts/                     ← install, sync, and validation scripts (PowerShell + bash)
@@ -65,6 +69,10 @@ Most agents load the skill automatically when a task matches its description (bu
 >
 > Apply ui-ux-nova and polish the settings form — focused fix only.
 
+> Find a minimal toggle switch on Uiverse and adapt it to our settings page.
+
+The Uiverse.io search needs Python 3 and network access the first time (`python scripts/uiverse.py sync` downloads ~25 MB into `~/.cache/ui-ux-nova/`, or `$UIVERSE_CACHE`).
+
 If your agent doesn't discover skills automatically, tell it to read the installed `SKILL.md`.
 
 ## Contributing
@@ -85,6 +93,8 @@ The interaction principles (success confirmation, emphasis, fade and blur, elast
 
 <!-- TODO: add the title, author, and URL of each source video. -->
 - _Source videos to be credited here (title — author — link)._
+
+Uiverse.io elements come from [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) (MIT License); the skill keeps attribution to each element's author.
 
 Reference values come from public standards and research: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/), [Material Design](https://m3.material.io/), [Nielsen Norman Group](https://www.nngroup.com/) (response-time limits, usability heuristics), [web.dev Core Web Vitals](https://web.dev/articles/vitals), and [Laws of UX](https://lawsofux.com/).
 

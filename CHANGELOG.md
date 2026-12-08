@@ -2,6 +2,18 @@
 
 All notable changes to this skill. The format follows [Keep a Changelog](https://keepachangelog.com/) and the version is also stored in `metadata.version` inside `SKILL.md`.
 
+## [2.1.0] — 2026-12-08
+
+### Added
+- **Uiverse.io support:** `references/uiverse.md` explains when to use the [Uiverse.io](https://uiverse.io/) community library, how to choose an element, and the required adaptation pass (semantics, tokens, states, contrast, motion, attribution).
+- `scripts/uiverse.py` (Python 3, standard library only): `sync`, `categories`, `search` (by tags, category, stack), and `show` (code plus a ready-to-copy MIT attribution). It reads the official open-source archive [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) from a local cache, because uiverse.io blocks automated requests.
+- Mode table and description now cover "find a ready-made component to adapt".
+- Eval case B10 for adapting a Uiverse element.
+- **Templates reference:** `references/templates.md` maps known website template and component sources (HTML5 UP, Start Bootstrap, Cruip, Vercel Templates, Astro Themes, Tailwind Plus, ThemeForest, shadcn/ui, Magic UI, HyperUI, Flowbite, Preline, DaisyUI…) to each stack with their licenses, gives section structures for common page types (SaaS landing, portfolio, e-commerce, local business, dashboard, docs/blog), and the adaptation pass required before shipping. Mode table updated; eval case B11.
+
+### Changed
+- Installers copy the skill's `scripts/` folder for Cursor too; `validate.sh` checks that mentioned scripts exist; CI smoke-tests the script.
+
 ## [2.0.0] — 2026-12-07
 
 ### Changed

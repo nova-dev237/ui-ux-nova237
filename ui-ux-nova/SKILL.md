@@ -1,9 +1,9 @@
 ---
 name: ui-ux-nova
-description: Design, audit, and polish web and mobile interfaces — hierarchy, layout, typography, color, spacing, forms, interaction states, motion, accessibility, and responsive behavior. Use when building a new screen, page, or component; reviewing or improving an existing UI ("polish this", "audit the UX", "make it look professional", "it looks generic / AI-made", "redesign"); fixing usability or accessibility issues; or proposing a research-backed product design. Not for backend-only or non-visual work.
+description: Design, audit, and polish web and mobile interfaces — hierarchy, layout, typography, color, spacing, forms, interaction states, motion, accessibility, and responsive behavior. Use when building a new screen, page, or component; reviewing or improving an existing UI ("polish this", "audit the UX", "make it look professional", "it looks generic / AI-made", "redesign"); fixing usability or accessibility issues; finding a ready-made component on Uiverse.io or a website template/starter to adapt; or proposing a research-backed product design. Not for backend-only or non-visual work.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   author: nova-dev237
 ---
 
@@ -21,15 +21,17 @@ Supporting files are in `references/`, inside this skill's folder. Open only the
 | Review a screen, "what's wrong with this UI" | Audit | §1, §2, audit report in §5 | `references/checklist.md` |
 | New page/product, or an authorized system-wide redesign | Build | §1 → §5 | `references/tokens.md`, `references/checklist.md` |
 | Design informed by other products or platforms | Research | `references/research-workflow.md` first, then Build | — |
+| Find a ready-made component to adapt ("from Uiverse", a button/loader/toggle idea) | Build or Focused fix | `references/uiverse.md` first | `scripts/uiverse.py` |
+| Start from a website template, starter, or component library, or plan a page's section structure | Build | `references/templates.md` first | `references/uiverse.md` |
 
-Other references: `references/motion.md` (animation patterns and timing), `references/topics.md` (dark mode, UX writing, loading and empty states, performance, i18n/RTL, navigation, Figma-to-code, UI code architecture, ethical design).
+Other references: `references/motion.md` (animation patterns and timing), `references/topics.md` (dark mode, UX writing, loading and empty states, performance, i18n/RTL, navigation, Figma-to-code, UI code architecture, ethical design), `references/uiverse.md` (searching and adapting Uiverse.io components with `scripts/uiverse.py`), `references/templates.md` (template and component sources by stack, licenses, and section structures for common page types).
 
 ## 1. Inspect before editing
 
 1. Read the framework, routes, components, existing tokens or theme, styling approach, and supported modes (light/dark, RTL).
 2. Identify the user's goal and the single primary action of the screen.
 3. Render the screen when tools allow (see §4) at **360, 768 and 1280 px** wide. Ground every finding in a visible detail and its location — never a vague "looks AI-generated".
-4. Follow the project's existing styling approach (CSS, CSS Modules, Tailwind, CSS-in-JS, component library). In a project with no convention, use what the stack already supports best. Do not add a UI or animation library without a clear, stated need.
+4. Follow the project's existing styling approach (CSS, CSS Modules, Tailwind, CSS-in-JS, component library). In a project with no convention, use what the stack already supports best. Do not add a UI or animation library without a clear, stated need. Copy-in snippets (e.g. from Uiverse.io) are not dependencies, but they must be adapted to the project's tokens and rules.
 
 ## 2. Decide the scope
 
